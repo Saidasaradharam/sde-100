@@ -1,6 +1,6 @@
 """
 Problem: LC 11 - Container With Most Water
-Link/Submitted in: https://leetcode.com/problems/container-with-most-water/
+Link/Submitted in: https://neetcode.io/problems/max-water-container/history?list=allNC&submissionIndex=2
 Pattern: Two Pointers (Opposite Ends, Greedy Shrink)
 Invariant: Area is bounded by min(heights[start], heights[end]) and width (end - start); moving the taller wall can only shrink width without raising the bottleneck, so always move the shorter wall inward.
 Time: O(n) | Space: O(1)
